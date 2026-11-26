@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Browser profiles (logged-in sessions, cookies)
+.*-profile/
+.nopecha-firefox/
+
+# Secrets
+gmail/credentials.json
+gmail/token.json
+.env
+
+# Personal data
+jobs.db
+jobs.db-*
+*.db
+*.sqlite
+job_matches.csv
+resume*.pdf
+*.pdf
+Basic_LinkedInDataExport_*
+*.zip
+
+# Recordings, debug dumps and screenshots (contain account and session details)
+*/recordings/
+*/debug/
+*.png
+
+# Personal details (copy profile.example.json to profile.json)
+profile.json
+
+# Kept local: Indeed's Camoufox/NopeCHA path
+indeed/
+camoufox_launch.py

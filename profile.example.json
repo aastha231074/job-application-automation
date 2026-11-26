@@ -1,0 +1,28 @@
+{
+  "name": "Your Name",
+  "linkedin": "https://www.linkedin.com/in/your-handle/",
+  "resume": "resume.pdf",
+  "notice_days": 30,
+  "current_ctc_lpa": 8,
+  "expected_ctc_lpa": 12,
+  "home_cities": [
+    "your city",
+    "nearby city"
+  ],
+  "location_preference": "open to anywhere in India or remote",
+  "email_pitch": "I'm a Software Developer at <Company> with <N> years of experience building <what you build> in <stack>.",
+  "referral_pitch": "I'm a software developer at <Company> (<N> years), building <what you build>.",
+  "recruiter_pitch": "I'm a software developer at <Company> (<N> years), working on <areas> in <stack>.",
+  "recruiter_location": "Open to locations across India or remote.",
+  "hooks": [
+    [
+      "kafka|stream",
+      "One sentence about your streaming work, used when the job mentions Kafka."
+    ],
+    [
+      "scrap|crawl",
+      "One sentence about your crawling work, used when the job mentions scraping."
+    ]
+  ],
+  "base_hook": "One sentence about your main project, used when no hook matches."
+}

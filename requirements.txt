@@ -1,0 +1,6 @@
+pandas==3.0.6
+python-jobspy==1.2.0
+curl_cffi==0.16.3
+playwright==1.62.0
+google-auth-oauthlib
+google-api-python-client
